@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PracVerse | The book that comes alive</title>
+<meta name="description" content="PracVerse is an IIT and IIM founded practical-learning company. Students build, code and fly drones, train AI, and work with robotics and 3D printing, from Class 1 to 12.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Caveat:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js");setTimeout(function(){if(!window.__pvReady)document.documentElement.classList.remove("js")},4000);</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+    <symbol id="i-school" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 6 8-4 8 4"/><path d="m18 10 4 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-8l4-2"/><path d="M14 22v-4a2 2 0 0 0-4 0v4"/><path d="M18 5v17"/><path d="M6 5v17"/><circle cx="12" cy="9" r="2"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="16" height="20" x="4" y="2" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 3 20 12 6 21 6 3"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+
+    <!-- illustrated objects -->
+    <symbol id="o-drone" viewBox="0 0 220 120">
+      <g stroke="#071f63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M110 66 L42 40 M110 66 L178 40" fill="none"/>
+        <path d="M92 84 L80 106 M128 84 L140 106 M70 106 h20 M130 106 h20" fill="none"/>
+        <rect x="34" y="34" width="16" height="14" rx="4" fill="#0b2f8f"/>
+        <rect x="170" y="34" width="16" height="14" rx="4" fill="#0b2f8f"/>
+        <ellipse class="prop" cx="42" cy="28" rx="32" ry="6" fill="#bfe3ff"/>
+        <ellipse class="prop" cx="178" cy="28" rx="32" ry="6" fill="#bfe3ff"/>
+        <path d="M76 62 Q110 40 144 62 L138 84 Q110 94 82 84 Z" fill="#f7b928"/>
+        <circle cx="110" cy="72" r="11" fill="#fff"/>
+        <circle cx="110" cy="72" r="5" fill="#071f63" stroke="none"/>
+        <circle class="blink" cx="88" cy="66" r="3.5" fill="#3fb55a" stroke="none"/>
+      </g>
+    </symbol>
+    <symbol id="o-plane" viewBox="0 0 220 120">
+      <g stroke="#071f63" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M44 58 L24 24 L46 26 L70 54 Z" fill="#ff7a59"/>
+        <path d="M30 64 Q30 50 60 50 L160 50 Q196 52 198 66 Q196 80 160 82 L60 82 Q30 80 30 64Z" fill="#fff"/>
+        <path d="M96 70 L70 108 L98 108 L132 70 Z" fill="#2f7df6"/>
+        <circle cx="100" cy="62" r="5.5" fill="#bfe3ff"/><circle cx="120" cy="62" r="5.5" fill="#bfe3ff"/><circle cx="140" cy="62" r="5.5" fill="#bfe3ff"/>
+        <path d="M172 54 Q190 56 193 64 L170 64 Z" fill="#bfe3ff"/>
+        <ellipse class="prop-v" cx="204" cy="66" rx="4" ry="22" fill="#f7b928"/>
+      </g>
+    </symbol>
+    <symbol id="o-car" viewBox="0 0 220 130">
+      <g stroke="#071f63" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M18 94 L22 68 Q26 58 40 56 L70 54 L92 28 Q96 24 104 24 L150 24 Q158 24 164 32 L182 56 L196 60 Q204 62 204 72 L204 94 Z" fill="#ff7a59"/>
+        <path d="M100 33 L148 33 L165 55 L84 55 Z" fill="#bfe3ff"/>
+        <path d="M124 33 L124 55" fill="none"/>
+        <rect x="190" y="66" width="12" height="9" rx="2" fill="#f7b928"/>
+        <g class="wheel"><circle cx="62" cy="98" r="20" fill="#13213f"/><circle cx="62" cy="98" r="8" fill="#e6e6e6"/><path d="M62 84 v28" stroke="#e6e6e6" stroke-width="3"/></g>
+        <g class="wheel"><circle cx="166" cy="98" r="20" fill="#13213f"/><circle cx="166" cy="98" r="8" fill="#e6e6e6"/><path d="M166 84 v28" stroke="#e6e6e6" stroke-width="3"/></g>
+      </g>
+    </symbol>
+    <symbol id="o-robot" viewBox="0 0 140 190">
+      <g stroke="#071f63" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+        <line x1="70" y1="30" x2="70" y2="14"/>
+        <circle class="blink" cx="70" cy="11" r="7" fill="#f7b928"/>
+        <path d="M38 108 Q18 118 20 136" fill="none"/>
+        <circle cx="20" cy="141" r="7" fill="#e8f2ff"/>
+        <g class="wave-arm"><path d="M102 108 Q122 96 126 76" fill="none"/><circle cx="126" cy="70" r="7" fill="#e8f2ff"/></g>
+        <path d="M56 150 v22 M84 150 v22" fill="none"/>
+        <rect x="42" y="170" width="24" height="11" rx="5" fill="#0b2f8f"/>
+        <rect x="74" y="170" width="24" height="11" rx="5" fill="#0b2f8f"/>
+        <rect x="38" y="96" width="64" height="56" rx="14" fill="#2f7df6"/>
+        <circle cx="70" cy="122" r="9" fill="#f7b928"/>
+        <rect x="26" y="30" width="88" height="64" rx="22" fill="#e8f2ff"/>
+        <rect x="38" y="44" width="64" height="36" rx="15" fill="#13213f"/>
+        <circle cx="56" cy="61" r="7" fill="#5fe0ff" stroke="none"/>
+        <circle cx="84" cy="61" r="7" fill="#5fe0ff" stroke="none"/>
+        <path d="M62 72 Q70 78 78 72" stroke="#5fe0ff" stroke-width="3" fill="none"/>
+      </g>
+    </symbol>
+    <symbol id="o-rocket" viewBox="0 0 90 190">
+      <g stroke="#071f63" stroke-width="4" stroke-linejoin="round">
+        <path class="flame" d="M32 140 Q45 184 58 140 Z" fill="#f7b928"/>
+        <path d="M22 112 L6 146 L26 140 Z" fill="#ff7a59"/>
+        <path d="M68 112 L84 146 L64 140 Z" fill="#ff7a59"/>
+        <path d="M45 8 Q78 42 70 140 L20 140 Q12 42 45 8Z" fill="#fff"/>
+        <path d="M45 8 Q60 22 66 40 L24 40 Q30 22 45 8Z" fill="#ff7a59"/>
+        <circle cx="45" cy="74" r="13" fill="#bfe3ff"/>
+      </g>
+    </symbol>
+    <symbol id="o-bulb" viewBox="0 0 90 120">
+      <g stroke="#071f63" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M45 8 a32 32 0 0 1 20 57 q-6 6 -6 16 h-28 q0 -10 -6 -16 a32 32 0 0 1 20 -57Z" fill="#ffe58a"/>
+        <path d="M33 90 h24 M35 100 h20 M40 110 h10" fill="none"/>
+        <path d="M37 60 l8 -16 l8 16" fill="none"/>
+      </g>
+    </symbol>
+    <symbol id="o-cube" viewBox="0 0 100 100">
+      <g stroke="#071f63" stroke-width="4" stroke-linejoin="round">
+        <path d="M50 10 L88 30 L50 50 L12 30Z" fill="#c9f0d2"/>
+        <path d="M12 30 L50 50 L50 92 L12 72Z" fill="#3fb55a"/>
+        <path d="M88 30 L50 50 L50 92 L88 72Z" fill="#2a8a42"/>
+      </g>
+    </symbol>
+    <symbol id="o-tree" viewBox="0 0 60 60">
+      <g stroke="#071f63" stroke-width="3" stroke-linejoin="round"><rect x="26" y="38" width="8" height="16" fill="#a0672e"/><circle cx="30" cy="26" r="18" fill="#3fb55a"/></g>
+    </symbol>
+    <symbol id="o-tower" viewBox="0 0 60 60">
+      <g stroke="#071f63" stroke-width="3" stroke-linejoin="round"><rect x="14" y="6" width="32" height="50" rx="3" fill="#9fb3d9"/><path d="M22 16h6M32 16h6M22 26h6M32 26h6M22 36h6M32 36h6" stroke-width="4"/></g>
+    </symbol>
+    <symbol id="o-flag" viewBox="0 0 60 60">
+      <g stroke="#071f63" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M18 54V8"/><path d="M18 10 L46 18 L18 28Z" fill="#ff7a59"/><ellipse cx="18" cy="54" rx="10" ry="3" fill="#2a8a42"/></g>
+    </symbol>
+    <symbol id="o-cloud" viewBox="0 0 200 90"><path fill="currentColor" d="M40 84 a30 30 0 0 1 6-58 a40 40 0 0 1 74-8 a32 32 0 0 1 52 26 a24 24 0 0 1 -6 40Z"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav">
+  <a class="nav-logo" href="#top" aria-label="PracVerse home: back to the first page"><img src="assets/logo.png" alt="PracVerse" width="45" height="34"></a>
+  <nav aria-label="Chapters">
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#why">Why us</a></li>
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#programs">Programs</a></li>
+      <li><a href="#schools">For schools</a></li>
+      <li><a href="#stories">Stories</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <a class="btn btn-gold" href="#contact">Book a demo</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><svg width="26" height="26"><use href="#i-menu"/></svg></button>
+</header>
+
+<!-- ============ the world the book sits in ============ -->
+<main class="world" id="world">
+  <div class="sky-sun" id="sun" aria-hidden="true"></div>
+  <svg class="stars" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
+    <g fill="#fff"><circle cx="80" cy="60" r="1.6"/><circle cx="210" cy="140" r="1.2"/><circle cx="330" cy="40" r="1.8"/><circle cx="460" cy="110" r="1.1"/><circle cx="560" cy="30" r="1.5"/><circle cx="690" cy="160" r="1.3"/><circle cx="780" cy="70" r="1.9"/><circle cx="900" cy="130" r="1.2"/><circle cx="950" cy="40" r="1.4"/><circle cx="140" cy="220" r="1"/><circle cx="620" cy="240" r="1.1"/></g>
+  </svg>
+  <div class="cloud" style="top:14vh;width:180px;animation-duration:70s;animation-delay:-20s" aria-hidden="true"><svg viewBox="0 0 200 90"><use href="#o-cloud"/></svg></div>
+  <div class="cloud" style="top:38vh;width:120px;animation-duration:95s;animation-delay:-60s;opacity:.7" aria-hidden="true"><svg viewBox="0 0 200 90"><use href="#o-cloud"/></svg></div>
+  <div class="cloud" style="top:8vh;width:240px;animation-duration:120s;animation-delay:-90s;opacity:.8" aria-hidden="true"><svg viewBox="0 0 200 90"><use href="#o-cloud"/></svg></div>
+  <div class="hills" aria-hidden="true">
+    <svg viewBox="0 0 1440 300" preserveAspectRatio="none">
+      <path d="M0 140 Q240 40 520 120 T1040 100 T1440 110 V300 H0Z" fill="#8fdc9e"/>
+      <path d="M0 200 Q300 120 640 190 T1200 170 T1440 180 V300 H0Z" fill="#3fb55a"/>
+      <path d="M0 252 Q360 232 720 250 T1440 246 V300 H0Z" fill="#2a8a42"/>
+    </svg>
+  </div>
+
+  <!-- welcome plate, beside the closed book -->
+  <div class="intro-plate" id="introPlate">
+    <div class="kicker">PracVerse · Where every lesson is practical</div>
+    <h1>Every lesson starts as a <span class="hl">page</span>.</h1>
+    <p>Open the book and watch it come alive.</p>
+    <button class="btn btn-gold" id="openBtn" type="button">Open the book <svg><use href="#i-arrow"/></svg></button>
+    <small class="hint">or scroll, swipe, or press →</small>
+  </div>
+
+  <div class="book-wrap" id="bookWrap">
+    <div class="book" id="book" aria-live="polite">
+      <div class="book-shadow" aria-hidden="true"></div>
+      <div class="board-right" aria-hidden="true"></div>
+      <div class="spine" aria-hidden="true"></div>
+      <!-- inside of the back cover: always under the last leaf -->
+      <div class="base-page face endpaper" id="basePage" aria-hidden="true">
+        <div class="endplate">
+          <img src="assets/logo.png" alt="" width="60" height="45">
+          <span>…where every lesson is practical.</span>
+        </div>
+      </div>
+      <!-- leaves are built here by main.js from #pages -->
+    </div>
+  </div>
+
+  <!-- things that come alive, and our little drone guide -->
+  <div class="pop-layer" id="popLayer" aria-hidden="true">
+    <div class="pop pop-plane" id="popPlane"><div class="bob"><svg viewBox="0 0 220 120"><use href="#o-plane"/></svg></div></div>
+    <div class="pop pop-robot" id="popRobot"><div class="bob"><svg viewBox="0 0 140 190"><use href="#o-robot"/></svg></div></div>
+    <div class="pop pop-rocket" id="popRocket"><svg viewBox="0 0 90 190"><use href="#o-rocket"/></svg></div>
+    <div class="pop pop-bulb" id="popBulb"><div class="bob"><svg viewBox="0 0 90 120"><use href="#o-bulb"/></svg></div></div>
+    <div class="pop pop-cube" id="popCube"><div class="bob"><svg viewBox="0 0 100 100"><use href="#o-cube"/></svg></div></div>
+    <div class="pop pop-car" id="popCar"><svg viewBox="0 0 220 130"><use href="#o-car"/></svg></div>
+    <div class="buddy" id="buddy"><div class="bob"><svg viewBox="0 0 220 120"><use href="#o-drone"/></svg></div></div>
+    <div class="buddy-say" id="buddySay"></div>
+  </div>
+
+  <nav class="pager" id="pager" aria-label="Turn pages">
+    <button class="turn" id="prevBtn" type="button" aria-label="Previous page"><svg style="transform:rotate(-90deg)"><use href="#i-up"/></svg></button>
+    <div class="pager-label" id="pagerLabel">PracVerse</div>
+    <button class="turn" id="nextBtn" type="button" aria-label="Next page"><svg style="transform:rotate(90deg)"><use href="#i-up"/></svg></button>
+  </nav>
+</main>
+
+<!-- ============ the pages, in reading order ============
+     main.js moves these onto the leaves of the book. Without JavaScript they read as a normal page. -->
+<div class="pages-src" id="pages">
+
+  <!-- front cover -->
+  <div class="cover-art" id="coverArt">
+    <div class="frame"></div>
+    <img class="cover-mark" src="assets/logo.png" alt="">
+    <div class="cover-title">PRACVERSE</div>
+    <div class="cover-sub">The book that comes alive</div>
+    <div class="cover-badge">Build · Code · Fly</div>
+    <div class="cover-foot">Classes 1 to 12 · IIT &amp; IIM founded</div>
+  </div>
+
+  <!-- P0 · Contents -->
+  <section class="pg" data-chapter="Contents" aria-label="Contents">
+    <h2 class="toc-title" data-pop>Contents</h2>
+    <p class="hand" data-pop>Pick a chapter, or just turn the page →</p>
+    <ol class="toc">
+      <li data-pop><a href="#why"><span class="toc-ico" style="background:#ffe9a8"><svg><use href="#i-star"/></svg></span><span class="toc-name"><b>01</b>Why PracVerse</span><span class="dots"></span><span class="toc-pg" data-pg-of="why"></span></a></li>
+      <li data-pop><a href="#how"><span class="toc-ico" style="background:#cdeaff"><svg><use href="#i-wrench"/></svg></span><span class="toc-name"><b>02</b>How a lesson comes alive</span><span class="dots"></span><span class="toc-pg" data-pg-of="how"></span></a></li>
+      <li data-pop><a href="#programs"><span class="toc-ico" style="background:#c9f0d2"><svg><use href="#i-send"/></svg></span><span class="toc-name"><b>03</b>Programs</span><span class="dots"></span><span class="toc-pg" data-pg-of="programs"></span></a></li>
+      <li data-pop><a href="#projects"><span class="toc-ico" style="background:#ffd8cc"><svg><use href="#i-code"/></svg></span><span class="toc-name"><b>04</b>Things students made</span><span class="dots"></span><span class="toc-pg" data-pg-of="projects"></span></a></li>
+      <li data-pop><a href="#schools"><span class="toc-ico" style="background:#e1e6ff"><svg><use href="#i-school"/></svg></span><span class="toc-name"><b>05</b>For schools: CBSE CT &amp; AI</span><span class="dots"></span><span class="toc-pg" data-pg-of="schools"></span></a></li>
+      <li data-pop><a href="#partners"><span class="toc-ico" style="background:#f3e1f7"><svg><use href="#i-heart"/></svg></span><span class="toc-name"><b>06</b>Partner with us</span><span class="dots"></span><span class="toc-pg" data-pg-of="partners"></span></a></li>
+      <li data-pop><a href="#stories"><span class="toc-ico" style="background:#fff1cc"><svg><use href="#i-cap"/></svg></span><span class="toc-name"><b>07</b>Stories from the field</span><span class="dots"></span><span class="toc-pg" data-pg-of="stories"></span></a></li>
+      <li data-pop><a href="#contact"><span class="toc-ico" style="background:#dff3ff"><svg><use href="#i-mail"/></svg></span><span class="toc-name"><b>08</b>Your chapter</span><span class="dots"></span><span class="toc-pg" data-pg-of="contact"></span></a></li>
+    </ol>
+  </section>
+
+  <!-- P1 · Welcome -->
+  <section class="pg pg-hero" id="top" data-chapter="Welcome" aria-label="Welcome">
+    <div class="kicker" data-pop>IIT &amp; IIM founded · Class 1 to 12</div>
+    <h1 data-pop>We bring <span class="u">books to life</span>.</h1>
+    <p class="lede" data-pop>Drones, AI, robotics and 3D printing, taught hands-on in your school. Children stop reading about the future and start building it.</p>
+    <div class="cta-row" data-pop>
+      <a class="btn btn-gold" href="#contact">Book a free demo <svg><use href="#i-arrow"/></svg></a>
+      <button class="btn btn-white" type="button" data-next>Turn the page</button>
+    </div>
+    <svg class="sketch hero-sketch" viewBox="0 0 100 60" aria-hidden="true">
+      <line pathLength="1" x1="22" y1="18" x2="8" y2="12"/>
+      <line pathLength="1" x1="34" y1="18" x2="48" y2="12"/>
+      <ellipse pathLength="1" cx="8" cy="9" rx="8" ry="2"/>
+      <ellipse pathLength="1" cx="48" cy="9" rx="8" ry="2"/>
+      <rect pathLength="1" x="21" y="14" width="14" height="8" rx="3"/>
+      <path pathLength="1" d="M56 40 Q56 34 64 34 L86 34 Q94 35 95 39 Q94 43 86 44 L64 44 Q56 43 56 40Z"/>
+      <path pathLength="1" d="M72 40 L66 52 L73 52 L80 40"/>
+      <path pathLength="1" d="M60 37 L56 28 L61 29 L66 34"/>
+      <path pathLength="1" d="M8 52 Q30 44 52 50"/>
+      <text class="note" x="20" y="31">lift &gt; weight</text>
+      <text class="note" x="60" y="27">thrust →</text>
+    </svg>
+  </section>
+
+  <!-- P2 · Why A -->
+  <section class="pg" id="why" data-chapter="Why PracVerse" aria-labelledby="why-h">
+    <div class="chapter-tag" data-pop>Chapter <b>01</b> · Why PracVerse</div>
+    <h2 id="why-h" data-pop>Children read about the future. <span class="u">Ours build it.</span></h2>
+    <p class="lede" data-pop>PracVerse turns textbook ideas into things students hold, code and fly. Drones, AI, robotics, IoT and 3D printing, taught by trainers who are drone pilots themselves.</p>
+    <div class="stats">
+      <div class="stat" data-pop><div class="num" data-count="10000" data-suffix="+">10,000+</div><div class="lbl">Students taught</div></div>
+      <div class="stat" data-pop><div class="num" data-count="45" data-suffix="+">45+</div><div class="lbl">Partner institutions</div></div>
+      <div class="stat" data-pop><div class="num" data-count="10" data-suffix="+">10+</div><div class="lbl">Cities reached</div></div>
+      <div class="stat" data-pop><div class="num" data-count="100" data-suffix="%">100%</div><div class="lbl">Student satisfaction</div></div>
+    </div>
+  </section>
+
+  <!-- P3 · Why B -->
+  <section class="pg" data-chapter="Why PracVerse" aria-label="From the textbook to the real thing">
+    <h3 class="pg-sub" data-pop>From the textbook… <span class="u">to the real thing</span></h3>
+    <div class="compare">
+      <div class="compare-row" data-pop><span class="from">Reading about lift and drag</span><svg><use href="#i-arrow"/></svg><span class="to">Flying a drone they assembled</span></div>
+      <div class="compare-row" data-pop><span class="from">Memorising what AI is</span><svg><use href="#i-arrow"/></svg><span class="to">Training a model, then testing it</span></div>
+      <div class="compare-row" data-pop><span class="from">Copying code from the board</span><svg><use href="#i-arrow"/></svg><span class="to">Coding a flight path that works</span></div>
+      <div class="compare-row" data-pop><span class="from">Drawing a circuit diagram</span><svg><use href="#i-arrow"/></svg><span class="to">Wiring sensors that react</span></div>
+    </div>
+    <p class="hand big" data-pop>Every session ends with something that <em>works</em>, not something memorised.</p>
+  </section>
+
+  <!-- P4 · How A -->
+  <section class="pg" id="how" data-chapter="How it works" aria-labelledby="how-h">
+    <div class="chapter-tag" data-pop>Chapter <b>02</b> · How a lesson comes alive</div>
+    <h2 id="how-h" data-pop>Build. Code. Fly. <span class="u">Show.</span></h2>
+    <p class="lede" data-pop>Every session follows the same loop. Theory comes in when the student needs it to make the thing work.</p>
+    <div class="steps">
+      <article class="step" data-pop><div class="ico" style="background:#ffe9a8"><svg><use href="#i-wrench"/></svg></div><div><h3>Build</h3><p>Assemble drones and robots, and learn each part by holding it.</p></div></article>
+      <article class="step" data-pop><div class="ico" style="background:#cdeaff"><svg><use href="#i-code"/></svg></div><div><h3>Code</h3><p>From blocks to Python: flight paths, sensors and AI models.</p></div></article>
+      <article class="step" data-pop><div class="ico" style="background:#c9f0d2"><svg><use href="#i-send"/></svg></div><div><h3>Fly</h3><p>Test it for real. Crashes are how pilots and engineers learn.</p></div></article>
+      <article class="step" data-pop><div class="ico" style="background:#ffd8cc"><svg><use href="#i-star"/></svg></div><div><h3>Show</h3><p>A finale for parents, and a progress report for every child.</p></div></article>
+    </div>
+  </section>
+
+  <!-- P5 · How B: game -->
+  <section class="pg pg-game" data-chapter="How it works" aria-labelledby="game-h">
+    <h3 class="pg-sub" id="game-h" data-pop>Try it: <span class="u">code a flight path</span></h3>
+    <p class="small" data-pop>Get the drone to the flag. Avoid the trees and the tower. Add steps with the arrows, then press Fly.</p>
+    <div class="grid" id="grid" aria-label="Flight map, 6 columns by 4 rows" data-pop></div>
+    <div class="game-controls" data-pop>
+      <div class="blocks" role="group" aria-label="Add a step">
+        <button class="block" type="button" data-dir="up" aria-label="Up"><svg><use href="#i-up"/></svg></button>
+        <button class="block" type="button" data-dir="right" aria-label="Right"><svg style="transform:rotate(90deg)"><use href="#i-up"/></svg></button>
+        <button class="block" type="button" data-dir="down" aria-label="Down"><svg style="transform:rotate(180deg)"><use href="#i-up"/></svg></button>
+        <button class="block" type="button" data-dir="left" aria-label="Left"><svg style="transform:rotate(-90deg)"><use href="#i-up"/></svg></button>
+      </div>
+      <div class="game-actions">
+        <button class="btn btn-gold" type="button" id="runBtn"><svg><use href="#i-play"/></svg>Fly</button>
+        <button class="btn btn-white" type="button" id="resetBtn" aria-label="Reset"><svg><use href="#i-reset"/></svg></button>
+      </div>
+    </div>
+    <div class="program" id="program" aria-live="polite" aria-label="Your flight plan"></div>
+    <div class="game-msg" id="gameMsg" role="status"></div>
+  </section>
+
+  <!-- P6 · Programs A -->
+  <section class="pg" id="programs" data-chapter="Programs" aria-labelledby="prog-h">
+    <div class="chapter-tag" data-pop>Chapter <b>03</b> · Programs</div>
+    <h2 id="prog-h" data-pop>Life with <span class="u">Drone &amp; AI</span></h2>
+    <p class="lede" data-pop>India's first structured Drone &amp; AI program for schools, Classes 1 to 12. Pick the format that fits your year.</p>
+    <div class="programs">
+      <article class="program-card" data-pop>
+        <div class="art" style="background:#ffe9a8"><svg viewBox="0 0 220 120"><use href="#o-drone"/></svg></div>
+        <div class="body"><h3>Year-Long Future Tech Program</h3>
+          <div class="meta"><span class="pill">School</span><span class="pill o">30 sessions</span></div>
+          <p>Drones, AI, 3D printing, robotics and IoT, from first build to final showcase.</p></div>
+      </article>
+      <article class="program-card" data-pop>
+        <div class="art" style="background:#cdeaff"><svg viewBox="0 0 140 190"><use href="#o-robot"/></svg></div>
+        <div class="body"><h3>Short-Term Curriculum Integration</h3>
+          <div class="meta"><span class="pill">School</span><span class="pill o">16 sessions</span><span class="pill g">1–2 a week</span></div>
+          <p>A 2–3 month module in activity periods, covering drone tech and AI.</p></div>
+      </article>
+      <article class="program-card" data-pop>
+        <div class="art" style="background:#c9f0d2"><svg viewBox="0 0 220 120"><use href="#o-plane"/></svg></div>
+        <div class="body"><h3>Summer Camps</h3>
+          <div class="meta"><span class="pill">Holidays</span><span class="pill o">12 sessions</span></div>
+          <p>A hands-on taster in the break that ends in a flying demo.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- P7 · Programs B -->
+  <section class="pg" data-chapter="Programs" aria-label="More programs">
+    <div class="programs">
+      <article class="program-card" data-pop>
+        <div class="art" style="background:#ffd8cc"><svg viewBox="0 0 90 120"><use href="#o-bulb"/></svg></div>
+        <div class="body"><h3>Drone &amp; AI Workshop</h3>
+          <div class="meta"><span class="pill">School</span><span class="pill o">4 hours</span></div>
+          <p>One day: assemble, code and fly. The easiest way to see PracVerse in your school.</p></div>
+      </article>
+      <article class="program-card" data-pop>
+        <div class="art" style="background:#e1e6ff"><svg viewBox="0 0 90 190"><use href="#o-rocket"/></svg></div>
+        <div class="body"><h3>Drone Engineering &amp; Aeronautical Systems</h3>
+          <div class="meta"><span class="pill">College</span><span class="pill o">15 hours</span><span class="pill g">2–3 a week</span></div>
+          <p>An engineering track on the design and construction of drones.</p></div>
+      </article>
+      <article class="program-card" data-pop>
+        <div class="art" style="background:#f3e1f7"><svg viewBox="0 0 100 100"><use href="#o-cube"/></svg></div>
+        <div class="body"><h3>Drone Skill Development Program</h3>
+          <div class="meta"><span class="pill">NGO</span><span class="pill o">16 hours</span><span class="pill g">2–3 a week</span></div>
+          <p>A beginner-friendly skill program for school and college students.</p></div>
+      </article>
+    </div>
+    <p class="hand" data-pop>Every program can be shaped to your timetable.</p>
+  </section>
+
+  <!-- P8 · Programs C -->
+  <section class="pg" data-chapter="Programs" aria-label="What students learn">
+    <div class="outline-box" data-pop>
+      <h3>What students learn</h3>
+      <ul class="ticks">
+        <li><svg><use href="#i-check"/></svg>How drones fly, and why</li>
+        <li><svg><use href="#i-check"/></svg>Building a drone from scratch</li>
+        <li><svg><use href="#i-check"/></svg>Coding, from blocks to Python</li>
+        <li><svg><use href="#i-check"/></svg>Putting AI and ML into drones</li>
+        <li><svg><use href="#i-check"/></svg>Remote-control flying and 3D printing</li>
+      </ul>
+    </div>
+    <div class="outline-box alt" data-pop>
+      <h3>What it does for them</h3>
+      <ul class="ticks">
+        <li><svg><use href="#i-check"/></svg>Early exposure to drone and AI careers</li>
+        <li><svg><use href="#i-check"/></svg>Projects that make hard ideas simple</li>
+        <li><svg><use href="#i-check"/></svg>AI learnt by building, not memorising</li>
+        <li><svg><use href="#i-check"/></svg>Science, maths and coding in one project</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- P9 · Projects -->
+  <section class="pg" id="projects" data-chapter="Projects" aria-labelledby="proj-h">
+    <div class="chapter-tag" data-pop>Chapter <b>04</b> · Projects</div>
+    <h2 id="proj-h" data-pop>Things our students <span class="u">actually made</span></h2>
+    <div class="board">
+      <div class="note" data-drop>AI voice-control drone<small>Say "bye" and it lands.</small></div>
+      <div class="note" data-drop>Gesture-control drone<small>Train a model on hand signs.</small></div>
+      <div class="note" data-drop>Aerial film contest<small>Plan the shot, fly the camera.</small></div>
+      <div class="note" data-drop>Flight-path coding<small>A route that clears every obstacle.</small></div>
+      <div class="note" data-drop>Delivery systems<small>Drop a parcel on target.</small></div>
+      <div class="note" data-drop>3D-printed parts<small>Design it, print it, fit it.</small></div>
+    </div>
+  </section>
+
+  <!-- P10 · Schools A -->
+  <section class="pg" id="schools" data-chapter="For schools" aria-labelledby="cbse-h">
+    <div class="chapter-tag" data-pop>Chapter <b>05</b> · For schools</div>
+    <h2 id="cbse-h" data-pop>CBSE's new CT &amp; AI curriculum: <span class="u">we run the hard part.</span></h2>
+    <p class="lede" data-pop>From 2026–27, CBSE schools teach Computational Thinking and AI in Classes 3 to 8. The AI lessons and projects need new periods, a trained teacher and devices. That is the part we deliver.</p>
+    <div class="hours" data-pop>
+      <h3>Classes 6–8 · 100 hours a year</h3>
+      <div class="bar" role="img" aria-label="40 hours CT in maths, 20 hours AI, 40 hours projects; PracVerse runs the 60 hours of AI and projects">
+        <span style="flex:40;background:#e9e3d3">40 h CT</span><span style="flex:20;background:var(--gold)">20 h AI</span><span style="flex:40;background:#8fdc9e">40 h projects</span>
+      </div>
+      <div class="legend"><span><i style="background:#e9e3d3"></i>Your teachers</span><span><i style="background:var(--gold)"></i><i style="background:#8fdc9e"></i>PracVerse trainers: 60 h</span></div>
+    </div>
+    <div class="hours" data-pop>
+      <h3>Classes 3–5 · 50 hours a year</h3>
+      <div class="bar" role="img" aria-label="Computational thinking inside maths and EVS, about 25 hours with PracVerse">
+        <span style="flex:25;background:#e9e3d3">CT in maths, EVS</span><span style="flex:25;background:#9fd2ff">~25 h with us</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- P11 · Schools B -->
+  <section class="pg" data-chapter="For schools" aria-label="What the school gives and gets">
+    <div class="give" data-pop>
+      <h3>The school gives</h3>
+      <ul class="ticks">
+        <li><svg><use href="#i-check"/></svg>2 periods a week for Classes 6–8, 1 for Classes 3–5</li>
+        <li><svg><use href="#i-check"/></svg>A room to work in</li>
+      </ul>
+    </div>
+    <div class="get" data-pop>
+      <h3>The school gets</h3>
+      <ul class="ticks">
+        <li><svg><use href="#i-check"/></svg>All AI hours and both required projects per class, taught by our trainers</li>
+        <li><svg><use href="#i-check"/></svg>Kits and devices where the lab falls short</li>
+        <li><svg><use href="#i-check"/></svg>Practical exams, rubrics and journals in CBSE's format</li>
+        <li><svg><use href="#i-check"/></svg>A parents' showcase and a progress report for every child</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- P12 · Schools C -->
+  <section class="pg pg-center" data-chapter="For schools" aria-label="A learning companion">
+    <div class="evo" data-pop aria-hidden="true">
+      <svg viewBox="0 0 40 50"><ellipse cx="20" cy="28" rx="15" ry="19" fill="#fff5d6" stroke="#071f63" stroke-width="3"/><circle cx="14" cy="22" r="3" fill="#f7b928"/><circle cx="25" cy="34" r="2.5" fill="#8fd3ff"/></svg>
+      <svg viewBox="0 0 50 50"><path d="M6 46 Q6 12 25 12 Q44 12 44 46Z" fill="#8fd3ff" stroke="#071f63" stroke-width="3"/><circle cx="19" cy="28" r="3.5" fill="#071f63"/><circle cx="31" cy="28" r="3.5" fill="#071f63"/></svg>
+      <svg viewBox="0 0 60 70"><line x1="30" y1="16" x2="30" y2="6" stroke="#071f63" stroke-width="3"/><circle cx="30" cy="6" r="4" fill="#f7b928" stroke="#071f63" stroke-width="2.5"/><path d="M6 66 Q6 16 30 16 Q54 16 54 66Z" fill="#3fb55a" stroke="#071f63" stroke-width="3"/><circle cx="22" cy="38" r="4" fill="#fff" stroke="#071f63" stroke-width="2"/><circle cx="38" cy="38" r="4" fill="#fff" stroke="#071f63" stroke-width="2"/><path d="M24 50 Q30 55 36 50" stroke="#071f63" stroke-width="2.5" fill="none"/></svg>
+    </div>
+    <h2 data-pop>A learning journey, <span class="u">not just lessons</span></h2>
+    <p class="lede" data-pop>Each student raises their own learning companion. It grows as they master each topic and is tested in rounds through the year.</p>
+    <p class="hand big" data-pop>It grows with improvement, not rank, so every child has a reason to keep going.</p>
+  </section>
+
+  <!-- P13 · Partners -->
+  <section class="pg" id="partners" data-chapter="Partner with us" aria-labelledby="part-h">
+    <div class="chapter-tag" data-pop>Chapter <b>06</b> · Partner with us</div>
+    <h2 id="part-h" data-pop>Partnerships that <span class="u">change how students learn</span></h2>
+    <p class="lede" data-pop>Programs fit the existing timetable and can be funded through CSR.</p>
+    <div class="partners">
+      <article class="partner" data-pop><div class="ico"><svg><use href="#i-school"/></svg></div><h3>Schools</h3><p>Future-ready and NEP-aligned. Parents notice.</p></article>
+      <article class="partner" data-pop><div class="ico"><svg><use href="#i-heart"/></svg></div><h3>CSR funding</h3><p>Drone and AI learning for students who would never get it.</p></article>
+      <article class="partner" data-pop><div class="ico"><svg><use href="#i-cap"/></svg></div><h3>Colleges</h3><p>Engineering drone tracks with real builds and flight tests.</p></article>
+      <article class="partner" data-pop><div class="ico"><svg><use href="#i-building"/></svg></div><h3>Corporates</h3><p>Workshops that put your brand next to future skills.</p></article>
+    </div>
+  </section>
+
+  <!-- P14 · Stories A -->
+  <section class="pg" id="stories" data-chapter="Stories" aria-labelledby="story-h">
+    <div class="chapter-tag" data-pop>Chapter <b>07</b> · Stories</div>
+    <h2 id="story-h" data-pop>Pages from <span class="u">the field</span></h2>
+    <div class="events">
+      <article class="event" data-pop>
+        <svg class="deco" viewBox="0 0 220 120" aria-hidden="true"><use href="#o-drone"/></svg>
+        <div class="where">Drone Tech Workshop &amp; Expo 2025</div>
+        <h3>Tested by the Chief Minister</h3>
+        <p>Hon'ble CM Dr. Mohan Yadav tried our programmable drones. With MPCST, MPSEDC and IIT Indore.</p>
+      </article>
+      <article class="event" data-pop>
+        <svg class="deco" viewBox="0 0 100 100" aria-hidden="true"><use href="#o-cube"/></svg>
+        <div class="where">The Beacon School, Gurugram</div>
+        <h3>Build day</h3>
+        <p>Students assembled a drone and learnt what every core part does.</p>
+      </article>
+      <article class="event" data-pop>
+        <svg class="deco" viewBox="0 0 140 190" aria-hidden="true"><use href="#o-robot"/></svg>
+        <div class="where">R.N. Podar School, Mumbai</div>
+        <h3>AI takes the controls</h3>
+        <p>How AI and ML make drones smarter and more autonomous.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- P15 · Stories B -->
+  <section class="pg" data-chapter="Stories" aria-label="What people say">
+    <figure class="quote" data-pop>
+      <blockquote>A Grade 2 child confidently used terms like lift and drag, concepts usually taught in higher classes, just through the drone sessions.</blockquote>
+      <figcaption>Mrs. Vamsheepriya Amar<span>Principal, MVJ International School, Bangalore</span></figcaption>
+    </figure>
+    <figure class="quote" data-pop>
+      <blockquote>Saying "bye" made the drone land. Young learners are adapting impressively.</blockquote>
+      <figcaption>Dr. Mohan Yadav<span>Chief Minister of Madhya Pradesh</span></figcaption>
+    </figure>
+    <figure class="quote" data-pop>
+      <blockquote>The flying, the crashes and the memories made it unforgettable!</blockquote>
+      <figcaption>Akshra &amp; Ananya<span>Grade 10, Jr. Drone Pilots</span></figcaption>
+    </figure>
+  </section>
+
+  <!-- P16 · Contact A -->
+  <section class="pg" id="contact" data-chapter="Your chapter" aria-labelledby="contact-h">
+    <div class="chapter-tag" data-pop>Chapter <b>08</b> · Your chapter</div>
+    <h2 id="contact-h" data-pop>Let's write <span class="u">your school's next chapter</span></h2>
+    <p class="lede" data-pop>Tell us about your school and we'll plan a demo session with your students.</p>
+    <ul class="contact-list">
+      <li data-pop><a href="tel:+917738700773"><svg><use href="#i-phone"/></svg>+91 77387 00773</a></li>
+      <li data-pop><a href="tel:+919004802817"><svg><use href="#i-phone"/></svg>+91 90048 02817</a></li>
+      <li data-pop><a href="mailto:contact@pracverse.com"><svg><use href="#i-mail"/></svg>contact@pracverse.com</a></li>
+      <li data-pop><div><svg><use href="#i-pin"/></svg>Goregaon East, Mumbai</div></li>
+    </ul>
+    <div class="authors" id="about" data-pop>
+      <div class="authors-h">Written by drone pilots</div>
+      <div class="founders">
+        <div class="founder"><span class="avatar" style="background:var(--navy)">HW</span><b>Harsh Wardhan</b><small>IIT Indore</small></div>
+        <div class="founder"><span class="avatar" style="background:var(--grass-deep)">H</span><b>Harshika</b><small>Delhi University</small></div>
+        <div class="founder"><span class="avatar" style="background:var(--coral)">YW</span><b>Yash Wardhan</b><small>IIM Kozhikode</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- P17 · Contact B: form -->
+  <section class="pg" data-chapter="Your chapter" aria-label="Book a demo">
+    <form class="contact" id="contactForm" novalidate data-pop>
+      <h3>Book a free demo</h3>
+      <div class="row2">
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div class="field"><label for="f-org">School or organisation</label><input id="f-org" name="org" autocomplete="organization" required></div>
+      </div>
+      <div class="row2">
+        <div class="field"><label for="f-role">You are</label>
+          <select id="f-role" name="role"><option>Principal / owner</option><option>Teacher</option><option>Parent</option><option>College</option><option>CSR / corporate</option><option>Other</option></select></div>
+        <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel"></div>
+      </div>
+      <div class="field"><label for="f-msg">What would you like to start with?</label><textarea id="f-msg" name="msg" rows="2" placeholder="For example: a workshop for Classes 6–8 in January"></textarea></div>
+      <p class="form-error" id="formError" role="alert"></p>
+      <button class="btn btn-navy" type="submit">Send <svg><use href="#i-send"/></svg></button>
+      <p class="form-note">This opens your email app with the details filled in.</p>
+    </form>
+  </section>
+
+  <!-- P18 · The end -->
+  <section class="pg pg-center" data-chapter="The end" aria-label="The end">
+    <svg class="mini-book" viewBox="0 0 120 70" aria-hidden="true" data-pop><path d="M60 14 Q34 2 6 8 V62 Q34 56 60 66 Q86 56 114 62 V8 Q86 2 60 14Z" fill="#fffaf0" stroke="#071f63" stroke-width="3.5" stroke-linejoin="round"/><path d="M60 14 V66" stroke="#071f63" stroke-width="3"/><path d="M16 22 Q34 18 50 24 M16 32 Q34 28 50 34 M70 24 Q86 18 104 22 M70 34 Q86 28 104 32" stroke="#c9bd9f" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg>
+    <h2 data-pop>The end? No. <span class="u">The beginning.</span></h2>
+    <p class="lede" data-pop>Empowering the next generation with drone, AI and future-tech programs that turn STEM into real-world skills.</p>
+    <div class="cta-row" data-pop>
+      <a class="btn btn-gold" href="#contact">Book a free demo</a>
+      <a class="btn btn-white" href="#top">Back to the start</a>
+    </div>
+    <p class="copy" data-pop>© 2026 PracVerse · contact@pracverse.com</p>
+  </section>
+</div>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
